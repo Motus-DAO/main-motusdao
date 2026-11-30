@@ -9,9 +9,9 @@ import { enabledToolSchemas, executeMottyTool } from "@/lib/motty/tools";
 import type { MottySession } from "@/lib/motty/types";
 
 const FALLBACK_ES =
-  "Puedo orientarte con el conocimiento público de MotusDAO, pero ahora mismo no pude completar la respuesta. Elige una puerta: Wellness Hub, Academia o Agents.";
+  "Puedo orientarte con el conocimiento público de MotusDAO, pero ahora mismo no pude completar la respuesta. Elige una puerta: Wellness Hub, Academia o Comunidad e inversores.";
 const FALLBACK_EN =
-  "I can orient you with public MotusDAO knowledge, but I could not finish this reply. Choose a door: Wellness Hub, Academy, or Agents.";
+  "I can orient you with public MotusDAO knowledge, but I could not finish this reply. Choose a door: Wellness Hub, Academy, or Community & investors.";
 
 export async function runPublicMottyTurn(input: {
   session: MottySession;
@@ -104,9 +104,9 @@ async function groundedFallback(
     if (!hits.length || !context) return fallbackCopy(locale);
 
     if (locale === "en") {
-      return `I am Motty, a guide to the MotusDAO ecosystem — not a therapist.\n\n${context}\n\nDoors: Wellness Hub (users), Academy (professionals), Agents (community / investors).`;
+      return `I am Motty, a guide to the MotusDAO ecosystem — not a therapist.\n\n${context}\n\nDoors: Wellness Hub (users), Academy (professionals), Community & investors (community / investors).`;
     }
-    return `Soy Motty, guía del ecosistema MotusDAO — no soy terapeuta.\n\n${context}\n\nPuertas: Wellness Hub (usuarios), Academia (profesionales), Agents (comunidad / inversores).`;
+    return `Soy Motty, guía del ecosistema MotusDAO — no soy terapeuta.\n\n${context}\n\nPuertas: Wellness Hub (usuarios), Academia (profesionales), Comunidad e inversores (comunidad / inversores).`;
   } catch {
     return fallbackCopy(locale);
   }

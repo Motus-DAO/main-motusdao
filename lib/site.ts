@@ -3,6 +3,9 @@ export const SITE_URL =
 
 export const SITE_NAME = "MotusDAO";
 
+/** Internal audience landing for the community / investors door. */
+export const COMMUNITY_PATH = "/community-investors";
+
 export const LINKS = {
   hub: "https://app.motusdao.org/",
   academia: "https://app.motusdao.org/academia",

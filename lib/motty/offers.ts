@@ -1,4 +1,4 @@
-import { LINKS } from "@/lib/site";
+import { COMMUNITY_PATH, LINKS } from "@/lib/site";
 import type { MottyAudience } from "@/lib/motty/types";
 
 /**
@@ -37,9 +37,9 @@ export const MOTTY_OFFERS: readonly MottyOffer[] = [
   {
     id: "agents",
     audience: "community",
-    href: LINKS.agents,
-    labelEs: "Agents",
-    labelEn: "Agents",
+    href: COMMUNITY_PATH,
+    labelEs: "Comunidad e inversores",
+    labelEn: "Community & investors",
   },
   {
     id: "psychat",

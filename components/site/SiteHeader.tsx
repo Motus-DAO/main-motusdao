@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { useSite } from "@/components/providers/SiteProviders";
 import { GlassEffect, GlassFilter } from "@/components/ui/liquid-glass";
@@ -46,8 +47,8 @@ export function SiteHeader() {
               padding: "0 clamp(8px, 2vw, 18px)",
             }}
           >
-            <a
-              href="#top"
+            <Link
+              href="/#top"
               className="flex items-center gap-2.5 no-underline"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -70,21 +71,21 @@ export function SiteHeader() {
               >
                 {t("brand")}
               </span>
-            </a>
+            </Link>
 
             <nav
               className="hidden items-center gap-6 text-sm lg:flex"
               style={{ color: tok.t2 }}
             >
-              <a href="#explora" className="transition-opacity hover:opacity-100" style={{ color: tok.t2 }}>
+              <Link href="/#explora" className="transition-opacity hover:opacity-100" style={{ color: tok.t2 }}>
                 {t("navExplore")}
-              </a>
-              <a href="#ecosistema" className="transition-opacity hover:opacity-100" style={{ color: tok.t2 }}>
+              </Link>
+              <Link href="/#red-viva" className="transition-opacity hover:opacity-100" style={{ color: tok.t2 }}>
                 {t("navPrinciples")}
-              </a>
-              <a href="#faq" className="transition-opacity hover:opacity-100" style={{ color: tok.t2 }}>
+              </Link>
+              <Link href="/#faq" className="transition-opacity hover:opacity-100" style={{ color: tok.t2 }}>
                 {t("navFaq")}
-              </a>
+              </Link>
               <a
                 href={LINKS.hub}
                 className="transition-opacity hover:opacity-100"
@@ -144,16 +145,19 @@ export function SiteHeader() {
                 />
               </button>
 
-              <a
-                href="#explora"
+              <Link
+                href="/#explora"
                 className="hidden whitespace-nowrap rounded-[10px] px-[18px] py-[9px] text-sm font-semibold tracking-wide text-white sm:inline-flex"
                 style={{ backgroundImage: "var(--grad-brand)" }}
                 onClick={() =>
-                  trackCta(t("heroCta"), { href: "#explora", location: "header" })
+                  trackCta(t("heroCta"), {
+                    href: "/#explora",
+                    location: "header",
+                  })
                 }
               >
                 {t("heroCta")}
-              </a>
+              </Link>
             </div>
           </div>
         </GlassEffect>

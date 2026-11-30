@@ -2,10 +2,11 @@
 
 import dynamic from "next/dynamic";
 import { SiteHeader } from "@/components/site/SiteHeader";
+import { SiteFooter } from "@/components/site/SiteFooter";
 import { ConstructionNotice } from "@/components/site/ConstructionNotice";
 import { useSite } from "@/components/providers/SiteProviders";
 import PrinciplesBento from "@/components/ui/bento";
-import { LINKS } from "@/lib/site";
+import { COMMUNITY_PATH, LINKS } from "@/lib/site";
 import { definitionWords, sequenceCues } from "@/lib/messages";
 import { ecosystemItems, menuConfig } from "@/data/ecosystem";
 import { AnswerReveal } from "@/components/home/AnswerReveal";
@@ -223,7 +224,7 @@ export function HomeView() {
                 title: t("pathCommunityTitle"),
                 body: t("pathCommunityBody"),
                 cta: t("pathCommunityCta"),
-                href: LINKS.agents,
+                href: COMMUNITY_PATH,
                 job: t("pathCommunityJob"),
                 detail: t("pathCommunityDetail"),
                 chips: [
@@ -457,23 +458,7 @@ export function HomeView() {
         </section>
       </main>
 
-      <footer className="chrome-dark relative z-10 border-t">
-        <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-10 text-sm text-white/60 md:flex-row md:items-center md:justify-between md:px-8">
-          <div>
-            <p className="font-heading text-base font-semibold">
-              <span className="text-gradient">{t("footerRights")}</span>
-            </p>
-            <p className="mt-1">{t("footerTagline")}</p>
-          </div>
-          <a
-            href={LINKS.mcp}
-            className="text-[#EC4899] hover:underline"
-            rel="noopener noreferrer"
-          >
-            {t("footerMcp")}
-          </a>
-        </div>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

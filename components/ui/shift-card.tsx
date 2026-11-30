@@ -142,7 +142,7 @@ function ShiftCard({
     }
   };
 
-  const onClick = (event: React.MouseEvent) => {
+  const handleOnClick = (event: React.MouseEvent) => {
     if (skipNavRef.current) {
       event.preventDefault();
       skipNavRef.current = false;
@@ -174,7 +174,7 @@ function ShiftCard({
     whileTap: reduceMotion ? undefined : { scale: 0.985 },
     transition,
     onPointerDown,
-    onClick,
+    handleOnClick,
     onMouseEnter: () => {
       if (fineHover) setHovered(true);
     },
@@ -208,14 +208,16 @@ function ShiftCard({
   );
 
   if (href) {
+    const external = /^https?:\/\//i.test(href);
+
     return (
       <motion.a
         ref={rootRef as React.Ref<HTMLAnchorElement>}
         href={href}
-        target="_blank"
-        rel="noopener noreferrer"
+        {...(external
+          ? { target: "_blank", rel: "noopener noreferrer" }
+          : {})}
         aria-label={ariaLabel}
-        onClick={onClick}
         {...motionBind}
       >
         {inner}
@@ -226,7 +228,6 @@ function ShiftCard({
   return (
     <motion.div
       ref={rootRef as React.Ref<HTMLDivElement>}
-      onClick={onClick}
       {...motionBind}
     >
       {inner}

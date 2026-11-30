@@ -4,7 +4,7 @@ export const messages = {
   es: {
     brand: "MotusDAO",
     navExplore: "Ecosistema",
-    navPrinciples: "Ecosistema",
+    navPrinciples: "Red viva",
     navFaq: "FAQ",
     themeLight: "Claro",
     themeDark: "Oscuro",
@@ -54,14 +54,14 @@ export const messages = {
     pathCommunityTitle: "Comunidad e inversores",
     pathCommunityBody:
       "Quienes sostienen la red: agentes, infraestructura y alianzas a largo plazo.",
-    pathCommunityCta: "Ver Agents",
+    pathCommunityCta: "Conocer la red",
     pathCommunityJob: "Quiero construir con la red",
     pathCommunityDetail:
       "Agentes, infraestructura y alianzas para coordinar y sostener programas de cuidado a largo plazo. Sin promesa de retorno.",
     pathCommunityChip1: "Agentes",
     pathCommunityChip2: "Infraestructura",
     pathCommunityChip3: "Gobernanza",
-    pathCommunityImageAlt: "Motus Agents",
+    pathCommunityImageAlt: "Comunidad e inversores MotusDAO",
     triPathNodeHint: "Tres puertas. Un mismo nodo.",
     layersLabel: "Red viva",
     layersTitle: "El cuidado no cabe en una sesión aislada.",
@@ -148,7 +148,7 @@ export const messages = {
       "No. MotusDAO opera como cuidado híbrido humano–IA. El juicio clínico permanece en el profesional.",
     faq4Q: "¿Cómo empiezo?",
     faq4A:
-      "Elige tu puerta en Explora el ecosistema: Wellness Hub para usuarios, Academia para profesionales, o Agents para comunidad e inversores.",
+      "Elige tu puerta en Explora el ecosistema: Wellness Hub para usuarios, Academia para profesionales, o Comunidad e inversores para quienes sostienen la red.",
     finalTitle: "La red se entra por un camino claro.",
     finalSupport:
       "Vuelve a las tres puertas — o continúa directo al Hub.",
@@ -165,7 +165,7 @@ export const messages = {
     mottyCrisis:
       "Si estás en crisis, MotusDAO no es un servicio de emergencia. Busca ayuda local inmediata.",
     mottyGreeting:
-      "Soy Motty. Puedo orientarte sobre qué es MotusDAO y por cuál puerta entrar: Wellness Hub, Academia o Agents.",
+      "Soy Motty. Puedo orientarte sobre qué es MotusDAO y por cuál puerta entrar: Wellness Hub, Academia o Comunidad e inversores.",
     mottyPlaceholder: "Pregunta sobre MotusDAO",
     mottySend: "Enviar",
     mottyClose: "Cerrar chat",
@@ -195,11 +195,86 @@ export const messages = {
       "Génesis, Fundamentos, Praxis, Validación y Portal Clínico. Una secuencia interna — no un título oficial.",
     splitSrOnly:
       "Tres capas de la práctica profesional: recursos para tu práctica, formación y comunidad, y una ruta de cinco bloques: Génesis, Fundamentos, Praxis, Validación y Portal Clínico.",
+    communityHeroTitle: "La red no se sostiene sola.",
+    communityHeroSupport:
+      "Agentes, infraestructura y alianzas de largo horizonte. Quienes sostienen MotusDAO no compran una promesa: aceptan una responsabilidad.",
+    communityHeroPrimary: "Explorar Agents",
+    communityHeroSecondary: "Volver a las puertas",
+    communityHeroNote:
+      "Sin promesa de retorno. Esta página no constituye una oferta de valores.",
+    communityPillarsLabel: "Quiénes sostienen la red",
+    communityPillarsTitle: "Tres capas de sostén.",
+    communityPillarsSupport:
+      "La comunidad no es audiencia. Es la capa que coordina, financia y hace exigible el cuidado.",
+    communityAgentsTitle: "Agentes",
+    communityAgentsBody:
+      "Operadores que coordinan rutas, programas y superficies de la red. Los agentes no sustituyen el juicio clínico: lo conectan con la operación.",
+    communityAgentsCta: "Abrir Agents",
+    communityInfraTitle: "Infraestructura",
+    communityInfraBody:
+      "Identidad, pagos, conocimiento y herramientas híbridas. La infraestructura sostiene la continuidad sin centralizar el poder sobre los datos.",
+    communityInfraCta: "Ver el Hub",
+    communityGovTitle: "Gobernanza",
+    communityGovBody:
+      "Reglas explícitas para decidir, corregir y rendir cuentas. Sin gobernanza, la comunidad se vuelve entusiasmo.",
+    communityGovCta: "Leer las salvaguardas",
+    communityWaysLabel: "Participación",
+    communityWaysTitle: "Construir con la red, no alrededor de ella.",
+    communityWaysSupport:
+      "Tres formas de entrar. Ninguna promete retorno, pacientes ni resultados clínicos.",
+    communityWay1Title: "Operar agentes",
+    communityWay1Body:
+      "Coordinar programas, rutas y superficies. Requiere criterio operativo y respeto por los límites clínicos.",
+    communityWay1Meta: "Para operadores y equipos",
+    communityWay2Title: "Capital de largo horizonte",
+    communityWay2Body:
+      "Financiar infraestructura que tarda en madurar. Capital paciente, expectativas explícitas y ninguna garantía de retorno.",
+    communityWay2Meta: "Para inversores y fondos",
+    communityWay3Title: "Alianzas institucionales",
+    communityWay3Body:
+      "Universidades, clínicas y organismos que comparten estándares de privacidad, evidencia y cuidado.",
+    communityWay3Meta: "Para instituciones",
+    communityGuardrailsLabel: "Salvaguardas",
+    communityGuardrailsTitle: "Lo que no se promete.",
+    communityGuardrailsSupport:
+      "La confianza no se declara. Se hace verificable.",
+    communityGuardrail1Title: "Sin retorno prometido",
+    communityGuardrail1Body:
+      "Ninguna comunicación de MotusDAO garantiza rendimiento financiero. Esta página no constituye una oferta de valores.",
+    communityGuardrail2Title: "Privacidad por diseño",
+    communityGuardrail2Body:
+      "La vigilancia se trata como riesgo por defecto. La arquitectura se construye en sentido contrario.",
+    communityGuardrail3Title: "Gobernanza explícita",
+    communityGuardrail3Body:
+      "Las reglas de decisión y los conflictos de interés se documentan antes de operar.",
+    communityGuardrail4Title: "Evidencia antes que narrativa",
+    communityGuardrail4Body:
+      "Las capacidades se etiquetan por madurez verificable. No se afirma lo que la evidencia aún no sostiene.",
+    communityFaqLabel: "FAQ",
+    communityFaqTitle: "Preguntas de comunidad e inversión.",
+    communityFaq1Q: "¿Cómo me involucro con la red?",
+    communityFaq1A:
+      "Empieza por Agents si quieres operar o coordinar. Si buscas financiar infraestructura, revisa primero las salvaguardas y el modelo. No hay un formulario de inversión en esta página.",
+    communityFaq2Q: "¿Qué espera MotusDAO de un inversor?",
+    communityFaq2A:
+      "Horizonte largo, tolerancia a la ambigüedad y respeto por los límites clínicos. No esperamos capital que necesite retornos a corto plazo.",
+    communityFaq3Q: "¿Hay retornos garantizados?",
+    communityFaq3A:
+      "No. MotusDAO no promete retornos, ingresos, pacientes ni resultados clínicos. Cualquier conversación de inversión requiere due diligence independiente.",
+    communityFaq4Q: "¿Qué es Agents y qué no es?",
+    communityFaq4A:
+      "Agents es la capa de coordinación y operación de la red. No es un marketplace de pacientes, no emite cédulas y no sustituye el juicio clínico.",
+    communityFinalTitle:
+      "Sostener la red es una decisión de largo plazo.",
+    communityFinalSupport:
+      "Explora Agents o vuelve a las tres puertas. La red es una; el camino depende de lo que puedas sostener.",
+    communityFinalPrimary: "Explorar Agents",
+    communityFinalSecondary: "Volver al inicio",
   },
   en: {
     brand: "MotusDAO",
     navExplore: "Ecosystem",
-    navPrinciples: "Ecosystem",
+    navPrinciples: "Living network",
     navFaq: "FAQ",
     themeLight: "Light",
     themeDark: "Dark",
@@ -249,14 +324,14 @@ export const messages = {
     pathCommunityTitle: "Community & investors",
     pathCommunityBody:
       "Those who sustain the network: agents, infrastructure, and long-horizon partnerships.",
-    pathCommunityCta: "See Agents",
+    pathCommunityCta: "Meet the network",
     pathCommunityJob: "I want to build with the network",
     pathCommunityDetail:
       "Agents, infrastructure, and partnerships to coordinate and sustain care programs over a long horizon. No return is promised.",
     pathCommunityChip1: "Agents",
     pathCommunityChip2: "Infrastructure",
     pathCommunityChip3: "Governance",
-    pathCommunityImageAlt: "Motus Agents",
+    pathCommunityImageAlt: "MotusDAO community & investors",
     triPathNodeHint: "Three doors. One node.",
     layersLabel: "Living network",
     layersTitle: "Care does not fit inside an isolated session.",
@@ -343,7 +418,7 @@ export const messages = {
       "No. MotusDAO operates as human–AI hybrid care. Clinical judgment remains with the professional.",
     faq4Q: "How do I start?",
     faq4A:
-      "Choose your door in Explore the ecosystem: Wellness Hub for users, Academy for professionals, or Agents for community and investors.",
+      "Choose your door in Explore the ecosystem: Wellness Hub for users, Academy for professionals, or Community & investors for those who sustain the network.",
     finalTitle: "The network is entered through a clear path.",
     finalSupport: "Return to the three doors — or continue straight to the Hub.",
     finalCtaExplore: "Explore the ecosystem",
@@ -359,7 +434,7 @@ export const messages = {
     mottyCrisis:
       "If you are in crisis, MotusDAO is not emergency care. Seek local help immediately.",
     mottyGreeting:
-      "I am Motty. I can help you understand MotusDAO and which door to enter: Wellness Hub, Academy, or Agents.",
+      "I am Motty. I can help you understand MotusDAO and which door to enter: Wellness Hub, Academy, or Community & investors.",
     mottyPlaceholder: "Ask about MotusDAO",
     mottySend: "Send",
     mottyClose: "Close chat",
@@ -389,6 +464,81 @@ export const messages = {
       "Genesis, Foundations, Praxis, Validation, and Clinical Portal. An internal sequence — not an official title.",
     splitSrOnly:
       "Three layers of professional practice: resources for your practice, training and community, and a five-block route: Genesis, Foundations, Praxis, Validation, and Clinical Portal.",
+    communityHeroTitle: "The network does not hold itself.",
+    communityHeroSupport:
+      "Agents, infrastructure, and long-horizon partnerships. Those who sustain MotusDAO do not buy a promise: they accept a responsibility.",
+    communityHeroPrimary: "Explore Agents",
+    communityHeroSecondary: "Back to the doors",
+    communityHeroNote:
+      "No return is promised. This page is not an offer of securities.",
+    communityPillarsLabel: "Who sustains the network",
+    communityPillarsTitle: "Three layers of support.",
+    communityPillarsSupport:
+      "Community is not an audience. It is the layer that coordinates, funds, and makes care accountable.",
+    communityAgentsTitle: "Agents",
+    communityAgentsBody:
+      "Operators who coordinate routes, programs, and surfaces of the network. Agents do not replace clinical judgment: they connect it to operations.",
+    communityAgentsCta: "Open Agents",
+    communityInfraTitle: "Infrastructure",
+    communityInfraBody:
+      "Identity, payments, knowledge, and hybrid tools. Infrastructure holds continuity without centralizing power over data.",
+    communityInfraCta: "See the Hub",
+    communityGovTitle: "Governance",
+    communityGovBody:
+      "Explicit rules to decide, correct, and be accountable. Without governance, community becomes enthusiasm.",
+    communityGovCta: "Read the guardrails",
+    communityWaysLabel: "Participation",
+    communityWaysTitle: "Build with the network, not around it.",
+    communityWaysSupport:
+      "Three ways in. None promises returns, patients, or clinical outcomes.",
+    communityWay1Title: "Operate agents",
+    communityWay1Body:
+      "Coordinate programs, routes, and surfaces. It requires operational judgment and respect for clinical boundaries.",
+    communityWay1Meta: "For operators and teams",
+    communityWay2Title: "Long-horizon capital",
+    communityWay2Body:
+      "Fund infrastructure that takes time to mature. Patient capital, explicit expectations, and no guaranteed return.",
+    communityWay2Meta: "For investors and funds",
+    communityWay3Title: "Institutional partnerships",
+    communityWay3Body:
+      "Universities, clinics, and organizations that share standards of privacy, evidence, and care.",
+    communityWay3Meta: "For institutions",
+    communityGuardrailsLabel: "Guardrails",
+    communityGuardrailsTitle: "What is not promised.",
+    communityGuardrailsSupport:
+      "Trust is not declared. It is made verifiable.",
+    communityGuardrail1Title: "No promised return",
+    communityGuardrail1Body:
+      "No MotusDAO communication guarantees financial performance. This page is not an offer of securities.",
+    communityGuardrail2Title: "Privacy by design",
+    communityGuardrail2Body:
+      "Surveillance is treated as a default risk. The architecture is built the opposite way.",
+    communityGuardrail3Title: "Explicit governance",
+    communityGuardrail3Body:
+      "Decision rules and conflicts of interest are documented before operating.",
+    communityGuardrail4Title: "Evidence before narrative",
+    communityGuardrail4Body:
+      "Capabilities are labeled by verifiable maturity. We do not claim what evidence does not yet support.",
+    communityFaqLabel: "FAQ",
+    communityFaqTitle: "Community and investment questions.",
+    communityFaq1Q: "How do I get involved with the network?",
+    communityFaq1A:
+      "Start with Agents if you want to operate or coordinate. If you are looking to fund infrastructure, review the guardrails and model first. There is no investment form on this page.",
+    communityFaq2Q: "What does MotusDAO expect from an investor?",
+    communityFaq2A:
+      "A long horizon, tolerance for ambiguity, and respect for clinical boundaries. We do not expect capital that needs short-term returns.",
+    communityFaq3Q: "Are returns guaranteed?",
+    communityFaq3A:
+      "No. MotusDAO does not promise returns, income, patients, or clinical outcomes. Any investment conversation requires independent due diligence.",
+    communityFaq4Q: "What is Agents, and what is it not?",
+    communityFaq4A:
+      "Agents is the coordination and operations layer of the network. It is not a patient marketplace, it does not issue licenses, and it does not replace clinical judgment.",
+    communityFinalTitle:
+      "Sustaining the network is a long-horizon decision.",
+    communityFinalSupport:
+      "Explore Agents or return to the three doors. The network is one; the path depends on what you can sustain.",
+    communityFinalPrimary: "Explore Agents",
+    communityFinalSecondary: "Back to home",
   },
 } as const;
 
