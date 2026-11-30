@@ -159,12 +159,7 @@ export function HomeView() {
           </ScrollMorphHero>
         </section>
 
-        {/* Answer block — pinned word reveal */}
-        <section className="border-b border-[var(--border-default)] bg-[var(--bg-elevated)]">
-          <AnswerReveal label={t("answerLabel")} body={t("answerBody")} />
-        </section>
-
-        {/* Tri-path — doors right after the short definition, before conceptual depth */}
+        {/* Tri-path — primary doors right after the hero, before conceptual depth */}
         <section
           id="explora"
           className="mx-auto max-w-6xl scroll-mt-24 px-5 py-16 md:px-8 md:py-20"
@@ -238,6 +233,11 @@ export function HomeView() {
               },
             ]}
           />
+        </section>
+
+        {/* Answer block — pinned word reveal, immediately after the doors */}
+        <section className="border-b border-[var(--border-default)] bg-[var(--bg-elevated)]">
+          <AnswerReveal label={t("answerLabel")} body={t("answerBody")} />
         </section>
 
         {/* Professional practice — scroll-split of the psychologist route */}
