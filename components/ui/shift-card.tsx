@@ -151,7 +151,9 @@ function ShiftCard({
     if (!fineHover && !tapped) {
       event.preventDefault();
       openFromTap();
+      return;
     }
+    onClick?.();
   };
 
   const shellClass = cn(
@@ -174,7 +176,7 @@ function ShiftCard({
     whileTap: reduceMotion ? undefined : { scale: 0.985 },
     transition,
     onPointerDown,
-    handleOnClick,
+    onClick: handleOnClick,
     onMouseEnter: () => {
       if (fineHover) setHovered(true);
     },
