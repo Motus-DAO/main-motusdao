@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { CommunityInvestorsView } from "@/components/community/CommunityInvestorsView";
+import { PageJsonLd } from "@/components/seo/PageJsonLd";
 import { messages } from "@/lib/messages";
 import { COMMUNITY_PATH, SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -38,51 +39,19 @@ export const metadata: Metadata = {
   },
 };
 
-const faqJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: messages.en.communityFaq1Q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: messages.en.communityFaq1A,
-      },
-    },
-    {
-      "@type": "Question",
-      name: messages.en.communityFaq2Q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: messages.en.communityFaq2A,
-      },
-    },
-    {
-      "@type": "Question",
-      name: messages.en.communityFaq3Q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: messages.en.communityFaq3A,
-      },
-    },
-    {
-      "@type": "Question",
-      name: messages.en.communityFaq4Q,
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: messages.en.communityFaq4A,
-      },
-    },
-  ],
-};
-
 export default function CommunityInvestorsPage() {
   return (
     <>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+      <PageJsonLd
+        path={COMMUNITY_PATH}
+        name={`${title} · ${SITE_NAME}`}
+        description={description}
+        faq={[
+          { q: messages.en.communityFaq1Q, a: messages.en.communityFaq1A },
+          { q: messages.en.communityFaq2Q, a: messages.en.communityFaq2A },
+          { q: messages.en.communityFaq3Q, a: messages.en.communityFaq3A },
+          { q: messages.en.communityFaq4Q, a: messages.en.communityFaq4A },
+        ]}
       />
       <CommunityInvestorsView />
     </>
