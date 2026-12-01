@@ -3,7 +3,9 @@ export const SITE_URL =
 
 export const SITE_NAME = "MotusDAO";
 
-/** Internal audience landing for the community / investors door. */
+/** Internal audience landings for the tri-path doors. */
+export const USERS_PATH = "/users";
+export const PROFESSIONALS_PATH = "/professionals";
 export const COMMUNITY_PATH = "/community-investors";
 
 export const LINKS = {

@@ -6,7 +6,12 @@ import { SiteFooter } from "@/components/site/SiteFooter";
 import { ConstructionNotice } from "@/components/site/ConstructionNotice";
 import { useSite } from "@/components/providers/SiteProviders";
 import PrinciplesBento from "@/components/ui/bento";
-import { COMMUNITY_PATH, LINKS } from "@/lib/site";
+import {
+  COMMUNITY_PATH,
+  LINKS,
+  PROFESSIONALS_PATH,
+  USERS_PATH,
+} from "@/lib/site";
 import { definitionWords, sequenceCues } from "@/lib/messages";
 import { ecosystemItems, menuConfig } from "@/data/ecosystem";
 import { AnswerReveal } from "@/components/home/AnswerReveal";
@@ -187,7 +192,7 @@ export function HomeView() {
                 title: t("pathUsersTitle"),
                 body: t("pathUsersBody"),
                 cta: t("pathUsersCta"),
-                href: LINKS.hub,
+                href: USERS_PATH,
                 job: t("pathUsersJob"),
                 detail: t("pathUsersDetail"),
                 chips: [
@@ -203,7 +208,7 @@ export function HomeView() {
                 title: t("pathProsTitle"),
                 body: t("pathProsBody"),
                 cta: t("pathProsCta"),
-                href: LINKS.academia,
+                href: PROFESSIONALS_PATH,
                 job: t("pathProsJob"),
                 detail: t("pathProsDetail"),
                 chips: [

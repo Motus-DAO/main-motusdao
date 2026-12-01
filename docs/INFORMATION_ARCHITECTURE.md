@@ -21,16 +21,15 @@ Hero (morph cards: hybrid line → manifesto + CTA on scroll)
   → Final CTA → tri-path
 ```
 
-## Planned audience landings (not required for first paint)
+## Audience landings
 
-| Path (proposed) | Audience | Job |
-|-----------------|----------|-----|
-| `/para-ti` | Users | How to start care / Wellness Hub |
-| `/profesionales` | Psychologists | Community, Academia, practice tools |
-| `/comunidad` | Builders / members | Participate, agents |
-| `/inversores` | Investors / partners | Mission, model, contact (claims-safe) |
+| Path | Audience | Job |
+|------|----------|-----|
+| `/users` (`/para-ti`, `/usuarios`) | Users | How to start care / Wellness Hub |
+| `/professionals` (`/profesionales`) | Psychologists | Community, Academia, practice tools |
+| `/community-investors` (`/comunidad`, `/inversores`) | Builders / members / investors | Participate, agents, governance (claims-safe) |
 
-Exact slugs may change; keep tri-path labels stable in UX.
+Keep tri-path labels stable in UX. The home doors link to these internal routes.
 
 ## Linked Motus surfaces (subdomains / apps)
 

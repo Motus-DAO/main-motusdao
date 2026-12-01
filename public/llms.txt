@@ -6,6 +6,9 @@
 
 - [Home](https://www.motusdao.org/): Manifesto and product gateway
 - [Explore ecosystem](https://www.motusdao.org/#explora): Users · Professionals · Community/Investors
+- [Users](https://www.motusdao.org/users): Care entry, Wellness Hub, privacy, and continuity
+- [Professionals](https://www.motusdao.org/professionals): Community, Academia, and the professional route
+- [Community & investors](https://www.motusdao.org/community-investors): Agents, infrastructure, and governance
 - [Ecosystem map](https://www.motusdao.org/#ecosistema): Outbound Motus surfaces
 - [FAQ](https://www.motusdao.org/#faq): Extractable Q&A
 - [3D map](https://www.motusdao.org/#ecosistema-3d): Optional interactive explorer

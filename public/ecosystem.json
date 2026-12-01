@@ -8,7 +8,7 @@
       {
         "id": "users",
         "label": { "es": "Usuarios", "en": "Users" },
-        "href": "https://app.motusdao.org/"
+        "href": "https://www.motusdao.org/users"
       },
       {
         "id": "professionals",
@@ -16,7 +16,7 @@
           "es": "Profesionales de salud mental",
           "en": "Mental health professionals"
         },
-        "href": "https://app.motusdao.org/academia"
+        "href": "https://www.motusdao.org/professionals"
       },
       {
         "id": "community-investors",
@@ -24,7 +24,7 @@
           "es": "Comunidad e inversores",
           "en": "Community & investors"
         },
-        "href": "https://agents.motusdao.org/"
+        "href": "https://www.motusdao.org/community-investors"
       }
     ]
   },
